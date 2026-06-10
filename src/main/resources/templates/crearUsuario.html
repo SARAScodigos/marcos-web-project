@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Creacion de usuario</title>
+</head>
+<body>
+    <h1>crear un nuevo usuario</h1>
+    <form th:action="@{/usuarios}" th:object="${usuarios}" method="post">
+        <div>
+            <label>Nombre</label>
+            <input type="text" th:field="*{nombre}" placeholder="Mariano"></input>
+        </div>
+        <div>
+            <label>Edad</label>
+            <input type="number" th:field="*{edad}"></input>
+        </div>
+        <button type="submit">Crear usuario</button>
+        <a th:href="@{/usuarios/all}" >No vamos</a>
+    </form>
+</body>
+</html>

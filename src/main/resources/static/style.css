@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap');
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* ===================== SECCIONES ======================= */
+.section-container {
+    background: #FFFFFF;
+    border: 2px solid #424855;
+    padding: 30px;
+    margin: 35px auto;
+    max-width: 1100px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transform: translateY(40px) scale(0.97);
+    transition: 0.7s ease;
+}
+.section-container.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Título con icono */
+.section-title-icon {
+    text-align: center;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-icon {
+    font-size: 28px;
+    color: #D7A86E;
+}
+
+
+
+/* Controla el tamaño del logo */
+.logo-navbar {
+    width: 80px;  /* Ajusta el ancho según tu logo */
+    height: auto;  /* Mantiene la proporción */
+    max-height: 90px; /* Evita que el logo estire la barra de navegación */
+}
+.logo-navbar:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+/* Ajuste opcional para centrado vertical */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.main-nav {
+    background-color: #3B1F2B;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+/* Centrar menú */
+.navbar-nav {
+    gap: 25px;
+}
+
+/* Links */
+.navbar-nav .nav-link {
+    color: #0f0b01;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+/* Hover */
+.navbar-nav .nav-link:hover {
+    background-color: #19ccf4;
+    color: #3B1F2B;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Íconos */
+.navbar-nav .nav-link i {
+    margin-right: 6px;
+    color: #080807;
+}
+
+/* nosotros */
+#nosotros {
+    background-color: #f8f9fa;
+}
+
+#nosotros h2 {
+    font-weight: bold;
+}
+
+/* logo nostros */
+.imgNosotros{
+    width: 80%;
+    border-radius: 80px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    transition: 0.4s ease;
+}
+.imgNosotros:hover {
+    transform: scale(1.03);
+}
+
+/* Servicios */
+/* Fondo */
+.servicio-section {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+/* Tarjetas */
+.servicio-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Hover */
+.servicio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Íconos */
+.icono {
+    font-size: 40px;
+    color: #0d6efd;
+    transition: 0.3s;
+}
+
+/* Animación icono */
+.servicio-card:hover .icono {
+    transform: scale(1.2);
+}
+
+/* Carousel */
+.carousel-item {
+    min-height: 400px;
+}
+
+.carousel-caption {
+    bottom: 220px;
+    z-index: 2;
+}
+
+
+
+.carousel-caption p {
+    width: 60%;
+    margin: 10px auto;
+    font-size: 18px;
+}
+
+.carousel-inner::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.services {
+    padding: 80px 0;
+}
+
+.bg-car1 {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url(img/l1.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg-car2 {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url(img/l2.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg-car3 {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url(img/l3.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box-icons i {
+    font-size: 40px;
+}
+
+.box-icons h3 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.product {
+    padding: 80px 0;
+}
+
+.card img {
+    width: 250px;
+    height: 250px;
+}
+
+.banner {
+    padding: 50px 0;
+    margin-bottom: 80px;
+    background-color: #ffffff;
+}
+
+.banner h2 {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.banner img {
+    width: 560px;
+}
+
+@media(max-width:767) {
+
+    .carousel-item {
+        min-height: 500px;
+    }
+
+    .carousel-item img {
+        height: 500px;
+    }
+
+    .carousel-caption {
+        bottom: 30px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 50px;
+        margin-top: 0;
+    }
+
+    .carousel-caption p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .services {
+        padding: 30px 0;
+    }
+
+    .product {
+        padding: 30px 0 0 0;
+    }
+
+    .banner {
+        margin-bottom: 30px;
+    }
+
+}
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Lista de Usuarios</title>
+</head>
+<body>
+<h1>Usuarios</h1>
+
+<!-- Enlace para crear nuevo usuario -->
+<a th:href="@{/usuarios/nuevo}">Crear Nuevo Usuario</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Edad</th>
+    </tr>
+    <!-- th:each itera sobre la lista -->
+    <tr th:each="usuario : ${papasUsuarios}">
+        <td th:text="${usuario.id}">1</td>
+        <td th:text="${usuario.nombre}">Nombre</td>
+        <td th:text="${usuario.edad}">edad</td>
+    </tr>
+</table>
+</body>
+</html>
